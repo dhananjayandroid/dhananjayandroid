@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <a href="https://imdjay.in"><img src="https://img.shields.io/badge/Portfolio-imdjay-brightgreen?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio imdjay.in"/></a>
+  <a href="https://imdjay.in"><img src="https://img.shields.io/badge/Portfolio-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio imdjay.in"/></a>
   <a href="https://www.linkedin.com/in/imdjay/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/imdjay9"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://medium.com/@imdjay"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
