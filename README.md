@@ -5,12 +5,12 @@
 </div>
 
 <p align="center">
-  <a href="https://imdjay.in"><img src="https://img.shields.io/badge/Portfolio-imdjay.in-3DDC84?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/imdjay/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/imdjay9"><img src="https://img.shields.io/badge/-X-000000?style=flat&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://medium.com/@imdjay"><img src="https://img.shields.io/badge/-Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://stackoverflow.com/users/4377954/de%cb%a3"><img src="https://img.shields.io/badge/-Stack_Overflow-F58025?style=flat&logo=stack-overflow&logoColor=white" alt="Stack Overflow"/></a>
-  <a href="mailto:dhananjayandroid@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://imdjay.in"><strong>Portfolio — imdjay.in</strong></a> ·
+  <a href="https://www.linkedin.com/in/imdjay/">LinkedIn</a> ·
+  <a href="https://x.com/imdjay9">X</a> ·
+  <a href="https://medium.com/@imdjay">Medium</a> ·
+  <a href="https://stackoverflow.com/users/4377954/de%cb%a3">Stack Overflow</a> ·
+  <a href="mailto:dhananjayandroid@gmail.com">Email</a>
 </p>
 
 ## About
